@@ -33,7 +33,7 @@ export async function handleCallback(
 
   const player = players.find((p) => p.userId === userId);
 
-  if (!player || !player.alive) {
+  if (!player?.alive) {
     return ctx.answerCallbackQuery("You are not alive.");
   }
 
