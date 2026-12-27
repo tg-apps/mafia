@@ -18,7 +18,7 @@
   "dependencies": {
     "@grammyjs/runner": "2.0.3",
     "drizzle-orm": "0.45.4",
-    "grammy": "1.48.0"
+    "grammy": "1.48.1"
   },
   "devDependencies": {
     "@gameroman/config": "0.3.0",
